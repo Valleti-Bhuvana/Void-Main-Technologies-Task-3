@@ -1,0 +1,15 @@
+ORDER ANALYTICS REPORT
+======================
+Unique Categories: [Electronics, Books, Home]
+
+Totals by Category:
+  - Electronics: $370.00
+  - Books: $57.50
+  - Home: $80.00
+
+Orders Sorted by Amount (High to Low):
+  ORD-104 | Rohan    | Electronics | $250.00
+  ORD-101 | Bhuvana  | Electronics | $120.00
+  ORD-105 | Meera    | Home        | $80.00
+  ORD-102 | Ananya   | Books       | $35.50
+  ORD-103 | Bhuvana  | Books       | $22.00
